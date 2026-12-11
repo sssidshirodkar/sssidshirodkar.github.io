@@ -1,0 +1,56 @@
+FOUR PORTALS, ONE FLUTTER WEB CODEBASE
+======================================
+
+A corporate banking platform with four very different users:
+
+  CMT       bank-side corporate management
+  HR        corporate HR teams onboarding employees
+  KAM       key account managers at the bank
+  Employee  the people who get the salary accounts, cards and loans
+
+Four portals, four Flutter developers, one codebase. Here is what kept it
+sane. (The client details stay under NDA; the engineering lessons don't.)
+
+
+1. MODULES WITH HARD WALLS
+--------------------------
+Each portal is a feature module. Shared code lives in a core layer:
+networking, auth, design system, form widgets. A portal can depend on
+core; portals never depend on each other. That rule meant four
+developers could work in parallel without merge-conflict roulette.
+
+
+2. RBAC IS NOT JUST HIDING BUTTONS
+----------------------------------
+Role-based access control was enforced on the backend (Spring Boot) and
+reflected in the app: routes, menus and actions are derived from the
+user's role, not hard-coded per screen. When a role's permissions
+changed, the UI followed automatically.
+
+
+3. FORMS ARE THE PRODUCT
+------------------------
+Banking onboarding is mostly forms: long, conditional, validated. A
+small internal form toolkit (field widgets + validation rules + a
+consistent error style) paid for itself within weeks.
+
+
+4. THE WEB IS NOT A BIG PHONE
+-----------------------------
+Flutter Web needs web thinking: responsive layouts for wide screens,
+keyboard navigation, deep links, browser back, and attention to first
+load. Performance work (lazy loading, lighter widget trees on data-heavy
+tables) mattered more than any animation.
+
+
+5. THE BACKEND TEAM IS YOUR TEAM
+--------------------------------
+Plenty of "Flutter bugs" turned out to be API contract mismatches. Sitting
+with the Spring Boot developers to trace issues end to end saved more time
+than any tool.
+
+
+As a lead, my job was the boundaries: architecture, task planning, code
+review, delivery. Clear boundaries let good developers move fast.
+
+  -- Siddhesh

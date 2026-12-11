@@ -1,38 +1,230 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siddhesh Shirodkar · Flutter Team Lead · Mobile & Flutter Web Engineer</title>
+  <meta name="description" content="Portfolio of Siddhesh Shirodkar, Flutter Team Lead in Mumbai with 10+ years building Android, iOS and Flutter Web apps: ClinicOS, HDFC E-Connect, TC Pay, DocSmart and more. Built as a 90s workstation in Flutter Web.">
+  <meta name="author" content="Siddhesh Shirodkar">
+  <meta name="theme-color" content="#008080">
+  <link rel="canonical" href="https://sssidshirodkar.github.io/">
 
-  <!-- iOS meta tags & icons -->
+  <!-- Open Graph / social previews -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Siddhesh Shirodkar · Flutter Team Lead">
+  <meta property="og:description" content="10+ years of Android & Flutter. Log on to SIDDHESH-WS, a 90s workstation built entirely in Flutter Web.">
+  <meta property="og:url" content="https://sssidshirodkar.github.io/">
+  <meta property="og:image" content="https://sssidshirodkar.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="The SIDDHESH-WS desktop: a 90s-style workstation with the Projects folder and About_Me.txt open">
+  <meta property="profile:first_name" content="Siddhesh">
+  <meta property="profile:last_name" content="Shirodkar">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sssidshirodkar.github.io/og-image.png">
+
+  <!-- iOS / PWA -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="siddhesh_shirodkar_portfolio">
+  <meta name="apple-mobile-web-app-title" content="SIDDHESH-WS">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>siddhesh_shirodkar_portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Siddhesh Shirodkar",
+    "jobTitle": "Flutter Team Lead",
+    "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN" },
+    "url": "https://sssidshirodkar.github.io/",
+    "sameAs": [
+      "https://www.linkedin.com/in/siddhesh-shirodkar-b4479941",
+      "https://github.com/sssidshirodkar"
+    ],
+    "knowsAbout": ["Flutter", "Flutter Web", "Dart", "Android", "Kotlin", "Java", "Firebase", "Clean Architecture", "BLoC", "Team Leadership"],
+    "alumniOf": "Mumbai University"
+  }
+  </script>
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; }
+
+    /* ---------- BIOS power-on screen (shown while Flutter loads) ---------- */
+    #bios {
+      position: fixed; inset: 0; z-index: 9999;
+      background: #000; color: #c0c0c0;
+      font: 18px/1.35 "Courier New", Courier, monospace;
+      padding: 28px 34px; box-sizing: border-box; overflow: hidden;
+      transition: opacity .45s ease;
+      cursor: default;
+    }
+    #bios.fade { opacity: 0; pointer-events: none; }
+    #bios .hdr { color: #fff; font-weight: bold; }
+    #bios .ok { color: #33ff66; }
+    #bios .dim { color: #808080; }
+    #bios .amber { color: #ffb000; }
+    #bios .line { white-space: pre-wrap; min-height: 1.35em; }
+    #bios .logo {
+      position: absolute; right: 34px; top: 28px; text-align: right;
+      color: #13b9fd; font-weight: bold; line-height: 1.1;
+    }
+    #bios .foot { position: absolute; left: 34px; bottom: 24px; right: 34px; color: #808080; }
+    #bios .cursor { display: inline-block; width: .6em; background: #c0c0c0; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (max-width: 600px) {
+      #bios { font-size: 13px; padding: 16px; }
+      #bios .logo { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #bios { transition: none; }
+      #bios .cursor { animation: none; }
+    }
+
+    /* Crawlable summary of the portfolio; hidden visually, not from search engines or screen readers
+       before the app loads. Removed from the accessibility tree once Flutter is up. */
+    .sr-only {
+      position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+  </style>
 </head>
 <body>
+  <div id="bios" role="status" aria-live="polite" aria-label="Loading Siddhesh Shirodkar's portfolio">
+    <div class="logo">SIDDHESH-WS<br><span style="color:#02569b">Flutter&nbsp;Edition</span></div>
+    <div id="bios-lines"></div>
+    <div class="foot">Press <span class="amber">any key</span> or click to skip &nbsp;·&nbsp; <a href="plain" style="color:#808080">Plain view</a></div>
+  </div>
+
+  <main id="seo-content" class="sr-only">
+    <h1>Siddhesh Shirodkar: Flutter Team Lead</h1>
+    <p>Mumbai, India. 10+ years in mobile application development, specialising in Android and Flutter: cross-platform and native apps, Flutter Web, team leadership and production delivery.</p>
+    <h2>Experience</h2>
+    <ul>
+      <li>Lead Flutter Developer, Symplicured Pte. Ltd. (ClinicOS), Remote, Jun 2026 – Nov 2026</li>
+      <li>Team Lead – Flutter, SnapWork Technologies, Mumbai, Oct 2024 – Apr 2026</li>
+      <li>Head of Mobile Team, Relife Medicare System, Mumbai, Oct 2018 – Apr 2024</li>
+      <li>Freelance Android Developer, Mumbai, Feb 2016 – Dec 2018</li>
+      <li>Software Developer, Ngage Pvt. Ltd., Mumbai, Jul 2015 – Nov 2017</li>
+    </ul>
+    <h2>Projects</h2>
+    <ul>
+      <li>ClinicOS: clinic management and WhatsApp automation platform (Flutter Web, Firebase, TypeScript Cloud Functions)</li>
+      <li>HDFC E-Connect: enterprise corporate banking platform with four role-based portals (Flutter Web, team lead)</li>
+      <li>TC Pay: Thomas Cook India forex and travel-card app (Flutter, BLoC, clean architecture)</li>
+      <li>Medicard Go, Bajaj Broking, DocSmart (4.4 on the Play Store), N-gage Messenger, WallBox, Med Brief</li>
+    </ul>
+    <h2>Skills</h2>
+    <p>Dart, Flutter, Flutter Web, Java, Kotlin, Android SDK, Firebase, Firestore, Cloud Functions, Clean Architecture, MVVM, BLoC, RxJava, Coroutines, Hilt, Retrofit, Dio, Google Maps API, REST APIs, Git, Agile, team leadership.</p>
+    <p>Contact: <a href="https://www.linkedin.com/in/siddhesh-shirodkar-b4479941">LinkedIn</a>, <a href="https://github.com/sssidshirodkar">GitHub</a>.</p>
+  </main>
+
+  <noscript>
+    <div style="color:#c0c0c0;font:16px 'Courier New',monospace;padding:24px">
+      SIDDHESH-WS needs JavaScript to boot. Siddhesh Shirodkar, Flutter Team Lead, Mumbai.
+      <a style="color:#33ff66" href="https://www.linkedin.com/in/siddhesh-shirodkar-b4479941">LinkedIn</a>
+    </div>
+  </noscript>
+
+  <script>
+    (function () {
+      var el = document.getElementById('bios');
+      var out = document.getElementById('bios-lines');
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var year = new Date().getFullYear();
+      var lines = [
+        ['hdr', 'SIDDHESH-WS BIOS v10.0  ·  Mumbai, IN'],
+        ['dim', '(C) 2015-' + year + ' Siddhesh Shirodkar. Built with Flutter.'],
+        ['', ''],
+        ['', 'CPU : Mobile Engineer, 10+ years @ full clock'],
+        ['mem', ''],
+        ['', ''],
+        ['post', 'Detecting Flutter / Dart ................'],
+        ['post', 'Detecting Flutter Web ...................'],
+        ['post', 'Detecting Android SDK / Kotlin / Java ...'],
+        ['post', 'Detecting Firebase / Cloud Functions ....'],
+        ['post', 'Detecting Clean Architecture / BLoC .....'],
+        ['post', 'Detecting Team: 4-7 developers led ......'],
+        ['post', 'Detecting Apps shipped to Play/App Store '],
+        ['', ''],
+        ['load', 'Loading Flutter engine']
+      ];
+      var i = 0, timer = null, flutterReady = false, done = false, started = Date.now();
+      var minMs = reduce ? 0 : 2600;
+
+      function add(cls, text) {
+        var d = document.createElement('div');
+        d.className = 'line ' + cls;
+        d.textContent = text;
+        out.appendChild(d);
+        return d;
+      }
+      function step() {
+        if (i >= lines.length) { waitForFlutter(); return; }
+        var l = lines[i++];
+        if (l[0] === 'mem') {
+          var d = add('', 'Memory Test : ');
+          var n = 0;
+          var t = setInterval(function () {
+            n += 1;
+            d.textContent = 'Memory Test : ' + n + ' year' + (n === 1 ? '' : 's') + ' of shipping';
+            if (n >= year - 2015) { clearInterval(t); d.innerHTML += ' <span class="ok">OK</span>'; timer = setTimeout(step, 120); }
+          }, reduce ? 0 : 45);
+          return;
+        }
+        if (l[0] === 'post') {
+          var p = add('', l[1] + ' ');
+          var ok = document.createElement('span'); ok.className = 'ok'; ok.textContent = 'OK';
+          p.appendChild(ok);
+          timer = setTimeout(step, reduce ? 0 : 130);
+          return;
+        }
+        if (l[0] === 'load') {
+          var ld = add('amber', l[1]);
+          ld.id = 'bios-load';
+          var dots = 0;
+          window.__biosDots = setInterval(function () {
+            dots = (dots + 1) % 4;
+            ld.textContent = l[1] + '.'.repeat(dots);
+          }, 300);
+          timer = setTimeout(step, 0);
+          return;
+        }
+        add(l[0], l[1]);
+        timer = setTimeout(step, reduce ? 0 : 90);
+      }
+      function finish() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        clearInterval(window.__biosDots);
+        var ld = document.getElementById('bios-load');
+        if (ld) ld.innerHTML = 'Starting SIDDHESH-WS... <span class="cursor">&nbsp;</span>';
+        setTimeout(function () {
+          el.classList.add('fade');
+          var seo = document.getElementById('seo-content');
+          if (seo) seo.setAttribute('aria-hidden', 'true');
+          setTimeout(function () { el.remove(); }, 500);
+        }, reduce ? 0 : 350);
+      }
+      function waitForFlutter() {
+        if (!flutterReady) return;
+        var wait = Math.max(0, minMs - (Date.now() - started));
+        setTimeout(finish, wait);
+      }
+      // Called from Dart (BootBridge) after Flutter's first frame.
+      window.biosDone = function () { flutterReady = true; if (i >= lines.length) waitForFlutter(); };
+      function skip() { minMs = 0; if (flutterReady) finish(); }
+      document.addEventListener('keydown', skip, { once: true });
+      el.addEventListener('click', function (e) { if (e.target.tagName !== 'A') skip(); });
+      step();
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

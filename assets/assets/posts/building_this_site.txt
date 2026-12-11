@@ -1,0 +1,114 @@
+HOW THIS 90s WORKSTATION IS BUILT
+=================================
+
+You're looking at a single Flutter Web app. No HTML templates or UI kit,
+and no images for the interface. Here's the tour.
+
+
+THE BOOT SCREEN
+---------------
+The BIOS screen is plain HTML and CSS in index.html. It plays while the
+Flutter engine downloads, then fades out once Flutter paints its first
+frame. The load time becomes part of the show.
+
+
+THE WINDOW MANAGER
+------------------
+  * Each open window is an immutable WinState (app, argument, rect,
+    minimised, maximised) held by a Riverpod Notifier.
+  * Z-order is just list order: focusing a window moves it to the end.
+  * Windows are keyed children of a Stack, so they keep their state while
+    they are reordered, minimised (Offstage) or maximised.
+  * Dragging and resizing are GestureDetectors feeding deltas back to the
+    notifier. Cursors come from MouseRegion.
+  * The "zoom rectangles" when you minimise or restore are a small
+    CustomPainter animation from the window to its taskbar button.
+
+
+PIXELS, WITHOUT IMAGES
+----------------------
+Every icon is a 16x16 grid of characters in a Dart file, painted with
+CustomPainter. The 3D bevels on buttons and windows are a second painter
+drawing two-pixel edges. Both stay crisp at any zoom level.
+
+
+SHADERS
+-------
+The CRT effect (scanlines, aperture grille, vignette, rolling band) and
+the starfield wallpaper/screensaver are GLSL fragment shaders, compiled by
+Flutter and run on your GPU via FragmentProgram.
+
+
+THE PHOTO
+---------
+The portrait in About_Me.txt is downsampled and Floyd-Steinberg dithered
+to a 16-colour palette, pixel by pixel in Dart, when the window opens.
+
+
+URLS AND THE BACK BUTTON
+------------------------
+go_router maps every window to a URL (/about, /projects/clinicos).
+Opening a window updates the address bar, a shared link opens that
+window directly, and Back takes you to the previous window.
+
+
+LOADING ONLY WHAT YOU USE
+-------------------------
+The game, the guestbook (and Firebase) and the PDF engine are deferred
+libraries: separate chunks that download the first time you open them.
+
+
+THE RESUME
+----------
+Resume.pdf isn't a file on a server. It's generated in your browser with
+package:pdf from the same data that drives this site, so it is never out
+of date.
+
+
+ON PHONES
+---------
+Under 700px wide, the desktop becomes a handheld organiser with the same
+programs, window manager and URLs, just presented one at a time.
+
+
+ACCESSIBILITY
+-------------
+Semantics labels on windows, icons and buttons; keyboard shortcuts and
+focus traversal; reduced-motion respected; and a Plain view with
+everything on one simple page.
+
+TESTING
+-------
+The rule I follow: keep logic out of widgets so it can be tested
+without a browser.
+  * The window manager is a plain Riverpod Notifier over immutable state.
+    Unit tests cover focus, z-order, minimise, the taskbar, resize limits,
+    deep-link parsing and windows being pulled back on screen when the
+    browser shrinks.
+  * Bug_Squash.exe is split into a pure Dart model (spawning, scoring,
+    incidents) and a painter, so the game rules are unit-tested too.
+  * Content tests guard the data itself: every project URL is unique and
+    URL-safe, NDA projects carry no store links, and no phone number is
+    published anywhere.
+  * Widget tests open every program on a simulated desktop and fail on any
+    layout overflow or exception. Writing one caught a real overflow on
+    small phones before it shipped.
+  * The resume test builds the PDF and checks it is a real PDF.
+
+
+SHIPPING
+--------
+GitHub Actions runs on every push and pull request:
+
+    flutter analyze  ->  flutter test  ->  flutter build web --wasm
+
+Only master deploys, straight to GitHub Pages. If analyze or a single
+test fails, nothing ships. CI also stamps the commit, the date and the
+number of tests that passed into the build. You can see them in
+My Workstation > Under the hood. A copy of index.html as 404.html lets
+links like /projects/clinicos survive a refresh on a static host.
+
+
+Questions? Open Contact.eml. I like talking about this stuff.
+
+  -- Siddhesh

@@ -1,0 +1,61 @@
+BOOKING CLINIC APPOINTMENTS OVER WHATSAPP
+=========================================
+
+Patients don't want another app. They already have WhatsApp.
+
+That was the starting point for the patient side of ClinicOS. Instead of
+asking people to install something, the clinic meets them where they
+already are: book, reschedule or cancel an appointment in a chat.
+
+
+THE SHAPE OF IT
+---------------
+
+  Patient  -->  WhatsApp Business Platform  -->  webhook
+                                                   |
+                                     Firebase Cloud Functions (TypeScript)
+                                                   |
+                           Firestore  <-- source of truth -->  Flutter Web
+                                                   |             (clinic staff)
+                                              Cloud Tasks
+                                      (reminders, timeouts, retries)
+
+  * Every incoming message hits a Cloud Function. It works out what the
+    patient wants, checks Firestore for slots and replies.
+
+  * Firestore is the single source of truth. The clinic dashboard (Flutter
+    Web) and the chat flow read and write the same documents, so a booking
+    made in WhatsApp appears on the receptionist's screen in real time.
+
+  * Cloud Tasks handles anything that has to happen later: reminders,
+    expiring a half-finished booking, retrying a failed send.
+
+
+THINGS THAT MATTERED
+--------------------
+
+1. Treat chat like a state machine.
+   A conversation is a series of states (choosing a doctor, choosing a slot,
+   confirming). Saving that state explicitly made the flow resumable and
+   much easier to debug.
+
+2. Cancellation is a feature, not an afterthought.
+   Making cancellation easy freed up slots for other patients. Clinics
+   care about no-shows more than almost anything else.
+
+3. Real clinics are the real test.
+   Staging told us the flow worked. The first live clinic told us how people
+   actually type: typos, voice notes, "tmrw morning?". Getting the agent
+   into a real clinic was the milestone that taught us the most.
+
+4. Keep the UI boring and fast.
+   Receptionists live in the dashboard all day. Responsive Flutter Web,
+   reusable components and fewer clicks beat anything fancy.
+
+
+WHAT I'D TELL MY PAST SELF
+--------------------------
+
+Ship to one real user earlier than feels comfortable. Then listen hard.
+
+  -- Siddhesh

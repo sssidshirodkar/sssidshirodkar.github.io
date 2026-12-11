@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,E,C={
-b0Q(){return new C.p4(null)},
+b0R(){return new C.p4(null)},
 p4:function p4(d){this.a=d},
 IN:function IN(d,e,f,g,h){var _=this
 _.d=d
@@ -61,11 +61,11 @@ return new C.IN(new C.OP(B.nv,D.aNG,D.Ui,x,w),B.a7,new A.cl(0,$.ap()),null,null)
 C.IN.prototype={
 aB(){var x,w=this
 w.aM()
-x=w.nv(w.gaah())
+x=w.nv(w.gaag())
 w.e!==$&&A.aM()
 w.e=x
 A.o4().bo(new C.ava(w),y.F)},
-aai(d){var x,w,v=this,u=v.f
+aah(d){var x,w,v=this,u=v.f
 v.f=d
 x=v.d
 w=x.c
@@ -89,7 +89,7 @@ return A.E(e.nl("Int","bugsquash.best",v.w),$async$v0)
 case 4:case 3:if(v.c!=null)v.N(new C.av5())
 return A.J(null,w)}})
 return A.K($async$v0,w)},
-aag(){var x,w=this
+aaf(){var x,w=this
 w.N(w.d.gkH())
 w.f=B.a7
 x=w.e
@@ -103,8 +103,8 @@ x=this.r
 x.Z$=$.ap()
 x.X$=0
 this.a8v()},
-H(d){return A.fS(A.aP(A.b([A.b7E(new C.av7(this),this.r,y.e),A.bI(new A.bk(B.o9,A.ec(A.lX(new C.av8(this)),D.QV,null,B.bd,B.cO,null),null),1)],y.u),B.aG,B.J,B.O),B.az,!0)},
-ahJ(){var x=null,w=A.b2(B.D,15,B.a8),v=new C.av4(),u=this.d,t=v.$2("SCORE",B.n.dO(B.y.j(u.f),5,"0")),s=v.$2("RELEASE","v1."+u.y),r=u.w
+H(d){return A.fS(A.aP(A.b([A.b7F(new C.av7(this),this.r,y.e),A.bI(new A.bk(B.o9,A.ec(A.lX(new C.av8(this)),D.QV,null,B.bd,B.cO,null),null),1)],y.u),B.aG,B.J,B.O),B.az,!0)},
+ahI(){var x=null,w=A.b2(B.D,15,B.a8),v=new C.av4(),u=this.d,t=v.$2("SCORE",B.n.dO(B.y.j(u.f),5,"0")),s=v.$2("RELEASE","v1."+u.y),r=u.w
 v=A.b([t,s,v.$2("INCIDENTS",B.n.ae("\u25a0",r)+B.n.ae("\u25a1",3-r)),v.$2("BEST",B.n.dO(B.y.j(this.w),5,"0"))],y.u)
 if(u.z>=5)v.push(A.X("COMBO x2!",x,x,x,w.ce(E.nC),x,x))
 return new A.bk(D.TJ,A.fr(B.bn,v,B.Mq,6,6),x)}}
@@ -139,7 +139,7 @@ r=new A.rJ()
 q.push(r)
 q=s.d
 if(q!=null)r.dK(q)
-a7.ju(s,a6)}n=A.zh(a2,a2,a2,a2,A.cH(a2,a2,a2,a2,a2,a2,a2,a2,a2,A.h3(D.QQ,26),"P\nR\nO\nD"),B.d1,B.av,a2,B.ha,B.bX)
+a7.ju(s,a6)}n=A.zg(a2,a2,a2,a2,A.cH(a2,a2,a2,a2,a2,a2,a2,a2,a2,A.h3(D.QQ,26),"P\nR\nO\nD"),B.d1,B.av,a2,B.ha,B.bX)
 n.ww()
 a5=n.b
 n.av(a7,new A.j(a4+(56-a5.c)/2,(x-a5.a.c.gb0())/2))
@@ -172,13 +172,13 @@ p=A.aMr(new A.j(q+Math.cos(e)*r,s+Math.sin(e)*r),4,4)
 d=g.dc()
 v.drawRect(A.cf(p),d)
 d.delete()}s=A.aJY().$3$color$fontSize$height(A.bd(g.r),20,1.1)
-a0=new A.zg(new A.dM(u,a2,a2,B.b_,a2,a2,a2,a2,a2,a2,s),B.bM,B.av,new A.iK(1),a2,a2,a2,a2,B.bX,a2)
+a0=new A.zf(new A.dM(u,a2,a2,B.b_,a2,a2,a2,a2,a2,a2,s),B.bM,B.av,new A.iK(1),a2,a2,a2,a2,B.bX,a2)
 a0.ww()
 u=j.a
 a0.av(a7,new A.j(u.a+-a0.b.c/2,u.b+(-30-20*i)))}if(a5.ax!=null&&a5.c===D.em){i=B.r.aZ(a5.ay/2.2,0,1)
 a5=a5.ax
-a1=A.zh(a2,a2,a2,a2,A.cH(a2,a2,a2,a2,a2,a2,a2,a2,a2,A.h3(B.nD.lG(1-i*i),24),a5),B.bM,B.av,a2,B.ha,B.bX)
-a1.awd(a3-80)
+a1=A.zg(a2,a2,a2,a2,A.cH(a2,a2,a2,a2,a2,a2,a2,a2,a2,A.h3(B.nD.lG(1-i*i),24),a5),B.bM,B.av,a2,B.ha,B.bX)
+a1.awc(a3-80)
 a1.av(a7,new A.j((a4-a1.b.c)/2,12))}},
 dB(d){return!0}}
 C.XX.prototype={
@@ -222,7 +222,7 @@ if(m.c!==D.em)return
 d=Math.min(d,0.05)
 m.Q+=d
 if((m.ay+=d)>2.2)m.ax=null
-if((m.as-=d)<=0){m.anH()
+if((m.as-=d)<=0){m.anG()
 m.as=Math.max(0.35,1.25-(m.y-1)*0.12)*(0.6+m.a.tg()*0.8)}x=m.b.a-56
 w=m.d
 v=A.U(w,y.D)
@@ -241,7 +241,7 @@ m.z=0
 t.push(new C.qz(new A.j(s,q.c.b),"INCIDENT!",0))
 if(m.w>=3)m.c=D.oW}}}for(w=t.length,r=0;r<w;++r)t[r].c+=d
 B.l.en(t,new C.a7M())},
-anH(){var x,w,v=this,u=v.a,t=u.tg()
+anG(){var x,w,v=this,u=v.a,t=u.tg()
 if(t<0.07)x=D.h6
 else x=t<0.07+0.08*B.y.aZ(v.y,1,4)?D.O5:D.O4
 switch(x.a){case 0:w=55
@@ -252,7 +252,7 @@ case 2:w=70
 break
 default:w=null}++v.at
 v.d.push(new C.C7(x,new A.j(-10,30+u.tg()*(v.b.b-60)),w*(0.8+u.tg()*0.5),u.tg()*3.141592653589793*2))},
-azn(d){var x,w,v,u,t,s,r,q,p,o,n=this
+azm(d){var x,w,v,u,t,s,r,q,p,o,n=this
 if(n.c!==D.em)return!1;++n.x
 w=n.d
 v=A.V(w).h("bx<1>")
@@ -297,7 +297,7 @@ C.av5.prototype={
 $0(){},
 $S:0}
 C.av7.prototype={
-$3(d,e,f){return this.a.ahJ()},
+$3(d,e,f){return this.a.ahI()},
 $S:710}
 C.av8.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o,n=null,m=this.a,l=m.d
@@ -317,11 +317,11 @@ q=A.X("Final score:      "+r+q,n,n,n,t,n,n)
 r=l.r
 p=A.X("Bugs squashed:    "+r,n,n,n,t,n,n)
 o=l.x
-m=A.b([v,B.cz,s,B.bG,q,p,A.X("Accuracy:         "+B.r.aR((o===0?0:r/o)*100)+"%",n,n,n,t,n,n),A.X("Time on call:     "+B.r.ac(l.Q,0)+"s",n,n,n,t,n,n),B.bG,A.X("Root cause: not enough code reviews. Action item: hire a Team Lead.",n,n,n,t.arr(B.dy),n,n),B.bV,A.cx(!1,!0,D.aTS,!0,0,m.gPS(),B.aB,n,n)],w)}else m=A.b([A.bo(A.b([D.aJ4,B.r4,A.bI(A.X("BUG SQUASH",n,n,n,A.h3(B.bx,40),n,n),1)],w),B.a_,B.J,B.O),B.bG,A.X("Bugs are crawling through the codebase toward PRODUCTION. Click to squash them before they ship.\n\n\u2022 Green bug: 10 pts\n\u2022 Red race condition: fast, 25 pts\n\u2022 Gold feature request: 50 pts + hotfix that clears the screen\n\nThree production incidents and it is post-mortem time.",n,n,n,A.cO(B.D,13,n),n,n),B.bV,A.cx(!1,!0,D.aU8,!0,0,m.gPS(),B.aB,n,n)],w)
+m=A.b([v,B.cz,s,B.bG,q,p,A.X("Accuracy:         "+B.r.aR((o===0?0:r/o)*100)+"%",n,n,n,t,n,n),A.X("Time on call:     "+B.r.ac(l.Q,0)+"s",n,n,n,t,n,n),B.bG,A.X("Root cause: not enough code reviews. Action item: hire a Team Lead.",n,n,n,t.arq(B.dy),n,n),B.bV,A.cx(!1,!0,D.aTS,!0,0,m.gPS(),B.aB,n,n)],w)}else m=A.b([A.bo(A.b([D.aJ4,B.r4,A.bI(A.X("BUG SQUASH",n,n,n,A.h3(B.bx,40),n,n),1)],w),B.a_,B.J,B.O),B.bG,A.X("Bugs are crawling through the codebase toward PRODUCTION. Click to squash them before they ship.\n\n\u2022 Green bug: 10 pts\n\u2022 Red race condition: fast, 25 pts\n\u2022 Gold feature request: 50 pts + hotfix that clears the screen\n\nThree production incidents and it is post-mortem time.",n,n,n,A.cO(B.D,13,n),n,n),B.bV,A.cx(!1,!0,D.aU8,!0,0,m.gPS(),B.aB,n,n)],w)
 x.push(A.nP(0,A.bF(B.aR,A.k8(A.ec(new A.b5(360,n,A.aP(m,B.aG,B.J,B.be),n),B.az,n,B.jI,B.dO,n),n,n,n,B.aS),B.T,B.u2,n,n,n,n,B.cG,n),n))}return A.fn(B.bB,x,B.ao,B.bz,n)},
 $S:117}
 C.av6.prototype={
-$1(d){return this.a.d.azn(d.b)},
+$1(d){return this.a.d.azm(d.b)},
 $S:26}
 C.av4.prototype={
 $2(d,e){var x=null
@@ -332,8 +332,8 @@ $1(d){return d.c>0.9},
 $S:z+2};(function aliases(){var x=C.MX.prototype
 x.a8v=x.l})();(function installTearOffs(){var x=a._instance_1u,w=a._instance_0u
 var v
-x(v=C.IN.prototype,"gaah","aai",1)
-w(v,"gPS","aag",0)
+x(v=C.IN.prototype,"gaag","aah",1)
+w(v,"gPS","aaf",0)
 w(C.OP.prototype,"gkH","jW",0)})();(function inheritance(){var x=a.mixinHard,w=a.inherit,v=a.inheritMany
 w(C.p4,A.T)
 w(C.MX,A.a1)
@@ -343,7 +343,7 @@ v(A.rK,[C.av9,C.av5])
 v(A.rL,[C.av8,C.av4])
 w(C.ZM,A.CP)
 w(C.XX,A.aj)
-v(A.A3,[C.C8,C.DQ])
+v(A.A2,[C.C8,C.DQ])
 v(A.q,[C.C7,C.qz,C.OP])
 x(C.MX,A.eV)})()
 A.aGd(b.typeUniverse,JSON.parse('{"p4":{"T":[],"e":[]},"IN":{"a1":["p4"]},"ZM":{"ac":[]},"XX":{"aj":[],"e":[]}}'))
@@ -377,4 +377,4 @@ D.aNG=new A.A(640,420)
 D.aOS=new A.iD("precise")
 D.aTS=new A.ct("Start next sprint",null,null,null,null,null,null,null,null)
 D.aU8=new A.ct("Start sprint",null,null,null,null,null,null,null,null)})()};
-(a=>{a["162oaTCoyJ0FKxRumgr7NfbdW8w="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["oE6TcXKNBnIOLKFn7HsqNEl3+Bg="]=a.current})($__dart_deferred_initializers__);
